@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Truto — integration infrastructure and developer APIs.">
+  <title>Truto — Sidharth Verma</title>
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <a href="../index.html" class="mark" aria-label="Home">~/sidharth</a>
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="site-nav" class="site-nav">
+      <a href="../work.html" class="is-active">projects</a>
+      <a href="../about.html">experience</a>
+      <a href="../contact.html">contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <article class="case-article">
+      <a href="../work.html" class="case-back">← projects</a>
+      <p class="label">case_study · software engineer</p>
+      <h1>Truto</h1>
+      <p class="case-lead">Usage-based billing, integration infrastructure (OAuth, webhooks, unified API mapping), and
+        AI-assisted Sentry plus API error triage with human-in-the-loop review—on TypeScript, Hono, and Cloudflare
+        Workers. Internal issues pipeline logged 1,275 API issues in one month with 100+ fixed before customer escalation.
+      </p>
+
+      <div class="case-facts">
+        <div>
+          <strong>role</strong>
+          <span>Software engineer</span>
+        </div>
+        <div>
+          <strong>stack</strong>
+          <span>TypeScript, Hono, Workers</span>
+        </div>
+        <div>
+          <strong>live</strong>
+          <span><a href="https://truto.one/" target="_blank" rel="noopener noreferrer">truto.one</a></span>
+        </div>
+      </div>
+
+      <div class="case-shots">
+        <figure class="case-shot">
+          <img src="../assets/img/portfolio/truto/home.png" alt="Truto homepage">
+          <figcaption>homepage</figcaption>
+        </figure>
+      </div>
+
+      <nav class="pager" aria-label="Project navigation">
+        <a class="btn" href="thevcproject.html">← TheVCProject</a>
+        <a class="btn btn--fill" href="dailyobjects.html">DailyObjects →</a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <span><a href="../work.html">projects</a></span>
+    <span><a href="../contact.html">contact</a></span>
+    <span>© <span id="y"></span></span>
+  </footer>
+
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+  <script src="../assets/js/site.js"></script>
+</body>
+
+</html>

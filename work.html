@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="description"
+    content="Projects by Sidharth Verma — Truto, DailyObjects, StudentPeeps, TheVCProject.">
+  <title>Projects — Sidharth Verma</title>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <a href="index.html" class="mark" aria-label="Home">~/sidharth</a>
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="site-nav" class="site-nav">
+      <a href="work.html" class="is-active">projects</a>
+      <a href="about.html">experience</a>
+      <a href="contact.html">contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <header class="page-intro">
+      <p class="label">projects</p>
+      <h1>Projects</h1>
+      <p>Production work I ship or own—integration infrastructure at Truto, commerce at DailyObjects, the StudentPeeps
+        platform, and TheVCProject research product.</p>
+    </header>
+
+    <div class="work-grid work-grid--featured">
+      <a href="work/truto.html" class="work-card">
+        <div class="work-card__img">
+          <img src="assets/img/portfolio/thumb/truto.png" alt="Truto">
+        </div>
+        <div class="work-card__body">
+          <span class="label">integrations · 2025–</span>
+          <h2>Truto</h2>
+          <p>Developer-facing APIs, billing automation, and AI-assisted incident triage.</p>
+        </div>
+      </a>
+      <a href="work/dailyobjects.html" class="work-card">
+        <div class="work-card__img">
+          <img src="assets/img/portfolio/thumb/dailyobjects.png" alt="DailyObjects">
+        </div>
+        <div class="work-card__body">
+          <span class="label">product · 2024–25</span>
+          <h2>DailyObjects</h2>
+          <p>Next.js commerce — journey automation, Meta ads, full-stack delivery.</p>
+        </div>
+      </a>
+      <a href="work/student-peeps.html" class="work-card">
+        <div class="work-card__img">
+          <img src="assets/img/portfolio/thumb/studentpeeps.png" alt="StudentPeeps">
+        </div>
+        <div class="work-card__body">
+          <span class="label">product · 2021–</span>
+          <h2>StudentPeeps</h2>
+          <p>Co-founder — 250K+ students, gift-card marketplace V2.</p>
+        </div>
+      </a>
+      <a href="work/thevcproject.html" class="work-card">
+        <div class="work-card__img">
+          <img src="assets/img/portfolio/thumb/thevcproject.png" alt="TheVCProject">
+        </div>
+        <div class="work-card__body">
+          <span class="label">product · side</span>
+          <h2>TheVCProject</h2>
+          <p>MERN research repository for India investor reports.</p>
+        </div>
+      </a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <span><a href="index.html">Home</a></span>
+    <span><a href="mailto:sidharthv605@gmail.com">Contact</a></span>
+    <span>© <span id="y"></span> Sidharth Verma</span>
+  </footer>
+
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+  <script src="assets/js/site.js"></script>
+</body>
+
+</html>
