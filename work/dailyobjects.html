@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="DailyObjects — Next.js e-commerce and growth engineering.">
+  <title>DailyObjects — Sidharth Verma</title>
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <a href="../index.html" class="mark" aria-label="Home">~/sidharth</a>
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="site-nav" class="site-nav">
+      <a href="../work.html" class="is-active">projects</a>
+      <a href="../about.html">experience</a>
+      <a href="../contact.html">contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <article class="case-article">
+      <a href="../work.html" class="case-back">← projects</a>
+      <p class="label">case_study · sde 1 · 2024–25</p>
+      <h1>DailyObjects</h1>
+      <p class="case-lead">Full-stack commerce with Next.js, React, and Node.js—abandoned-journey automation (13%
+        conversion on targeted journeys), Meta Event Match Quality 4.0→9.3, and Google/Meta Ads API integrations.</p>
+
+      <div class="case-facts">
+        <div>
+          <strong>role</strong>
+          <span>SDE 1</span>
+        </div>
+        <div>
+          <strong>stack</strong>
+          <span>Next.js, React, Node</span>
+        </div>
+        <div>
+          <strong>live</strong>
+          <span><a href="https://www.dailyobjects.com/" target="_blank"
+              rel="noopener noreferrer">dailyobjects.com</a></span>
+        </div>
+      </div>
+
+      <div class="case-shots">
+        <figure class="case-shot">
+          <img src="../assets/img/portfolio/dailyobjects/home.png" alt="DailyObjects homepage">
+        </figure>
+      </div>
+
+      <nav class="pager" aria-label="Project navigation">
+        <a class="btn" href="truto.html">← Truto</a>
+        <a class="btn btn--fill" href="student-peeps.html">StudentPeeps →</a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <span><a href="../work.html">projects</a></span>
+    <span><a href="../contact.html">contact</a></span>
+    <span>© <span id="y"></span></span>
+  </footer>
+
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+  <script src="../assets/js/site.js"></script>
+</body>
+
+</html>
